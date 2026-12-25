@@ -16,4 +16,4 @@ I build production AI systems: real-time voice agents, SIP telephony, LLM orches
 
 🎓 ITMO University, MSc Control Systems and Robotics
 
-📫 [Telegram](https://t.me/Nikel_Stone)
+📫 [LinkedIn](https://linkedin.com/in/nikita-vissarionov-84314029a) · [Telegram](https://t.me/Nikel_Stone)
