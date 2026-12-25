@@ -14,6 +14,13 @@ I build production AI systems: real-time voice agents, SIP telephony, LLM orches
 
 **Voice & LLM:** Asterisk · PJSIP · OpenAI Realtime API · Google Gemini · Yandex SpeechKit · MCP · RAG
 
+## Projects
+
+- 🤖 **Realtime voice agent**: phone calls in production · SIP, Asterisk, OpenAI Realtime API
+- 📄 **Document platform**: RAG search, DOCX generation, anonymization · Django, Celery, ChromaDB
+- 🎧 **Transcription platform**: GPU processing queue · FastAPI, Celery, FFmpeg
+- 🏠 **Jarvis** (pet project): local voice assistant for a smart home, in progress · whisper.cpp, Ollama, Piper
+
 🎓 ITMO University, MSc Control Systems and Robotics
 
 📫 [LinkedIn](https://linkedin.com/in/nikita-vissarionov-84314029a) · [Telegram](https://t.me/Nikel_Stone)
